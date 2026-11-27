@@ -1,4 +1,4 @@
-# BFS Graph Visualizer - PTIT
+# BFS Graph Visualizer 
 
 Dự án bài tập lớn môn Toán Rời Rạc (PTIT) - Ứng dụng mô phỏng trực quan thuật toán Duyệt theo chiều rộng (BFS) trên đồ thị.
 
